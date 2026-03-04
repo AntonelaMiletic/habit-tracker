@@ -1,0 +1,104 @@
+﻿@model List<object>
+
+@{
+    ViewData["Title"] = "Habit Calendar";
+
+    var firstObj = Model.FirstOrDefault();
+    var firstDate = firstObj != null
+        ? (DateTime)firstObj.GetType().GetProperty("Date").GetValue(firstObj)
+        : new DateTime(DateTime.Today.Year, DateTime.Today.Month, 1);
+
+    var monthStart = new DateTime(firstDate.Year, firstDate.Month, 1);
+    var prevStart = monthStart.AddMonths(-1);
+    var nextStart = monthStart.AddMonths(1);
+
+    var dayMap = Model.ToDictionary(
+        d => ((DateTime)d.GetType().GetProperty("Date").GetValue(d)).Date,
+        d => (IEnumerable<dynamic>)d.GetType().GetProperty("Habits").GetValue(d)
+    );
+
+    var habits = dayMap.Values.FirstOrDefault() ?? Enumerable.Empty<dynamic>();
+
+    DayOfWeek weekStart = DayOfWeek.Monday;
+    int shift = ((int)monthStart.DayOfWeek - (int)weekStart + 7) % 7;
+    var gridStart = monthStart.AddDays(-shift);
+    var gridEnd = gridStart.AddDays(41);
+}
+
+@section Styles {
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="~/css/calendar.css" asp-append-version="true" />
+}
+
+<div class="cal">
+    <div class="cal-head">
+        <h1 class="page-title">Habit Calendar</h1>
+
+        <div class="cal-nav">
+            <a class="pnav-btn" asp-action="Calendar"
+               asp-route-startDate="@prevStart.ToString("yyyy-MM-01")" title="Previous">
+                <i class="fas fa-chevron-left"></i>
+            </a>
+            <div class="month">@monthStart.ToString("MMMM yyyy")</div>
+            <a class="pnav-btn" asp-action="Calendar"
+               asp-route-startDate="@nextStart.ToString("yyyy-MM-01")" title="Next">
+                <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="legend">
+            <span class="dot heat-green"></span> Completed
+            <span class="dot heat-red"></span> Failed
+            <span class="dot heat-none"></span> No entry
+        </div>
+    </div>
+
+    <div class="habits-wrap">
+        @foreach (var habit in habits)
+        {
+            <section class="habit-card">
+                <div class="habit-head">
+                    <h3 class="habit-title">@habit.HabitName</h3>
+                </div>
+
+                <div class="wk-head">
+                    <div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div>
+                    <div>Fri</div><div>Sat</div><div>Sun</div>
+                </div>
+
+                <div class="grid">
+                    @for (var d = gridStart; d <= gridEnd; d = d.AddDays(1))
+                    {
+                        bool other = d.Month != monthStart.Month;
+                        bool isToday = d.Date == DateTime.Today.Date;
+
+                        var items = dayMap.TryGetValue(d.Date, out var list) ? list : Enumerable.Empty<dynamic>();
+                        var entry = items.FirstOrDefault(h => (int)h.HabitId == (int)habit.HabitId);
+
+                        bool? val = entry == null ? (bool?)null : (bool?)entry.IsCompleted;
+                        bool planned = entry != null && (bool)entry.IsPlanned;
+
+                        string heat = val == true ? "heat-green"
+                        : val == false ? "heat-red"
+                        : "heat-none";
+
+                        string tipStatus = val == true ? "Completed"
+                        : val == false ? "Failed"
+                        : "No entry";
+                        string tipPlan = planned ? "planned" : "not planned";
+
+                        <div class="day @heat @(other ? "other" : "") @(isToday ? "today" : "") @(planned ? "" : "not-planned")"
+                             title="@($"{d:ddd, dd MMM} • {tipStatus} • {tipPlan}")">
+                            <span class="num">@d.Day</span>
+                        </div>
+                    }
+                </div>
+            </section>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js"></script>
+}

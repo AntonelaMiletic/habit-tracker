@@ -1,0 +1,94 @@
+﻿@model HabitTracker.Model.Habit
+
+@{
+    ViewData["Title"] = "Habit Details";
+    var categoryMeta = ViewBag.CategoryMeta as Dictionary<string, (string Icon, string Color)>;
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/habit-details.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<h2 class="page-title">Habit Details</h2>
+
+<div class="details-card">
+    <div class="details-header">
+        <i class="fa @Model.Icon" style="color:@Model.Color"></i>
+        <span class="habit-name">@Model.Name</span>
+    </div>
+
+    <div class="details-grid">
+        <div class="detail-item">
+            <span class="label">Description</span>
+            <span class="value">@Model.Description</span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">Category</span>
+            <span class="value">
+                @Model.Category
+                @if (categoryMeta != null && categoryMeta.ContainsKey(Model.Category))
+                {
+                    var cat = categoryMeta[Model.Category];
+                    <i class="fa @cat.Icon ml-1" style="color:@cat.Color"></i>
+                }
+            </span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">Priority</span>
+            <span class="value">@Model.Priority</span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">Frequency</span>
+            <span class="value">
+                @if (Model.FrequencyArray != null && Model.FrequencyArray.Any())
+                {
+                    @string.Join(", ", Model.FrequencyArray)
+                }
+                else
+                {
+                    <em>No frequency set</em>
+                }
+            </span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">Start Date</span>
+            <span class="value">@Model.StartDate?.ToString("yyyy-MM-dd")</span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">End Date</span>
+            <span class="value">@Model.EndDate?.ToString("yyyy-MM-dd")</span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">Reminder Time</span>
+            <span class="value">
+                @(
+                    Model.ReminderTime.HasValue
+                    ? string.Format("{0:D2}:{1:D2}", Model.ReminderTime.Value.Hours, Model.ReminderTime.Value.Minutes)
+                    : ""
+                    )
+            </span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">Goal Per Day</span>
+            <span class="value">@Model.GoalPerDay</span>
+        </div>
+
+        <div class="detail-item">
+            <span class="label">Status</span>
+            <span class="value">@Model.Status</span>
+        </div>
+    </div>
+
+    <div class="details-actions">
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>

@@ -1,0 +1,1104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anton\\Documents\\HabitTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\statistics\\trends.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\statistics\\trends.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\statistics\\overview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\statistics\\overview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\statistics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\statistics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\statistics\\calendar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\statistics\\calendar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\habit\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\habit\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\habit\\dailyhabits.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\habit\\dailyhabits.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\habit\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\habit\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\habit\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\habit\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\habit\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\habit\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\habit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\habit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\habitentry\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\habitentry\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\routine\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\routine\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\routine\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\routine\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\routine\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\routine\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\routine\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\routine\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\routine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\routine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\services\\streakcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\services\\streakcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\hubs\\reminderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\hubs\\reminderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\controllers\\statisticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\controllers\\statisticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\controllers\\routinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\controllers\\routinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\controllers\\habitentrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\controllers\\habitentrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\controllers\\habitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\controllers\\habitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\trends.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\trends.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\statistics.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\statistics.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\routines.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\routines.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\routine-edit.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\routine-edit.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\routine-details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\routine-details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\routine-create.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\routine-create.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\overview.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\overview.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\history.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\history.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\habits.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\habits.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\habit-details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\habit-details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\habit-create.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\habit-create.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\delete.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\delete.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\dailyhabits.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\dailyhabits.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\wwwroot\\css\\calendar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\wwwroot\\css\\calendar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.model\\routinehabit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|solutionrelative:habittracker.model\\routinehabit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.model\\routine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|solutionrelative:habittracker.model\\routine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.model\\reminderlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|solutionrelative:habittracker.model\\reminderlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.model\\habitentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|solutionrelative:habittracker.model\\habitentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.model\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|solutionrelative:habittracker.model\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.model\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E71E61-3AFC-4690-8825-9931159A7641}|HabitTracker.Model\\HabitTracker.Model.csproj|solutionrelative:habittracker.model\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A34FC3-899B-4783-9E91-43D72C5353D3}|HabitTracker.DAL\\HabitTracker.DAL.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.dal\\habitdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9A34FC3-899B-4783-9E91-43D72C5353D3}|HabitTracker.DAL\\HabitTracker.DAL.csproj|solutionrelative:habittracker.dal\\habitdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|c:\\users\\anton\\documents\\habittracker\\habittracker.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7DD0298A-95A1-4A08-9537-F0BBC7967F64}|HabitTracker.Web\\HabitTracker.Web.csproj|solutionrelative:habittracker.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\appsettings.Development.json",
+              "RelativeToolTip": "HabitTracker.Web\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-29T09:04:23.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Create.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Habit\\Create.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Create.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Habit\\Create.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T09:56:57.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T12:34:34.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Calendar.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Calendar.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Statistics\\Calendar.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Calendar.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Statistics\\Calendar.cshtml*",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-23T12:01:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Index.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Statistics\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Index.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Statistics\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T22:31:51.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Overview.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Overview.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Statistics\\Overview.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Overview.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Statistics\\Overview.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T22:31:19.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Trends.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Trends.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Statistics\\Trends.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Statistics\\Trends.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Statistics\\Trends.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-23T19:52:31.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Program.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Program.cs*",
+              "RelativeToolTip": "HabitTracker.Web\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T09:43:17.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DailyHabits.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\DailyHabits.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Habit\\DailyHabits.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\DailyHabits.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Habit\\DailyHabits.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T20:17:27.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\appsettings.json",
+              "RelativeToolTip": "HabitTracker.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-26T14:33:39.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Delete.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Habit\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Delete.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Habit\\Delete.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T14:44:03.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Details.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Habit\\Details.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Details.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Habit\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T10:00:17.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Habit\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Edit.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Habit\\Edit.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T12:15:32.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Index.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Habit\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Habit\\Index.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Habit\\Index.cshtml*",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAtwNkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T23:01:20.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\HabitEntry\\History.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\HabitEntry\\History.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\HabitEntry\\History.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\HabitEntry\\History.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T14:27:53.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T22:36:08.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T15:06:28.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Create.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Routine\\Create.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Create.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Routine\\Create.cshtml*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T18:01:45.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Delete.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Routine\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Delete.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Routine\\Delete.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T16:25:32.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Details.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Routine\\Details.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Details.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Routine\\Details.cshtml*",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T14:17:48.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Routine\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Edit.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Routine\\Edit.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T21:10:27.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Index.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Routine\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Routine\\Index.cshtml*",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Routine\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T13:36:19.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StreakCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Services\\StreakCalculator.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Services\\StreakCalculator.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Services\\StreakCalculator.cs*",
+              "RelativeToolTip": "HabitTracker.Web\\Services\\StreakCalculator.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T11:53:39.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReminderService.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Services\\ReminderService.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Services\\ReminderService.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Services\\ReminderService.cs*",
+              "RelativeToolTip": "HabitTracker.Web\\Services\\ReminderService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T11:53:43.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Services\\EmailSender.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Services\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Services\\EmailSender.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Services\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T09:38:06.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T23:31:49.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StatisticsController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\StatisticsController.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Controllers\\StatisticsController.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\StatisticsController.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Controllers\\StatisticsController.cs",
+              "ViewState": "AgIAADUBAAAAAAAAAAAowCcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T22:24:17.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RoutineController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\RoutineController.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Controllers\\RoutineController.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\RoutineController.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Controllers\\RoutineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:36:10.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:07:04.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HabitEntryController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\HabitEntryController.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Controllers\\HabitEntryController.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\HabitEntryController.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Controllers\\HabitEntryController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T22:24:10.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HabitController.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\HabitController.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Controllers\\HabitController.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Controllers\\HabitController.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Controllers\\HabitController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T22:24:04.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T08:29:21.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ReminderHub.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Hubs\\ReminderHub.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Hubs\\ReminderHub.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Hubs\\ReminderHub.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Hubs\\ReminderHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T14:54:11.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T23:09:09.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T23:14:57.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T23:14:54.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "trends.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\trends.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\trends.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\trends.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\trends.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-24T00:56:18.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "statistics.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\statistics.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\statistics.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\statistics.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\statistics.css",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T21:34:12.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-15T21:11:34.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "routines.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routines.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\routines.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routines.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\routines.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T13:48:20.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "routine-edit.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routine-edit.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\routine-edit.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routine-edit.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\routine-edit.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T21:12:46.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "routine-details.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routine-details.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\routine-details.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routine-details.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\routine-details.css",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAcwOkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T14:29:06.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "routine-create.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routine-create.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\routine-create.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\routine-create.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\routine-create.css",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T18:53:29.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T16:30:00.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "HabitTracker.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAwwIIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T16:29:49.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "overview.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\overview.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\overview.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\overview.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\overview.css",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAAMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-23T13:55:17.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "home.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\home.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\home.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\home.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\home.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-16T12:39:49.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "history.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\history.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\history.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\history.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\history.css",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-18T14:41:01.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "habits.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\habits.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\habits.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\habits.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\habits.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-16T23:10:30.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "habit-details.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\habit-details.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\habit-details.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\habit-details.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\habit-details.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-18T13:08:00.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "habit-create.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\habit-create.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\habit-create.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\habit-create.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\habit-create.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-18T10:09:14.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "delete.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\delete.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\delete.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\delete.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\delete.css",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-19T16:27:17.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "dailyhabits.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\dailyhabits.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\dailyhabits.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\dailyhabits.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\dailyhabits.css",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-17T20:19:47.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "calendar.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\calendar.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\wwwroot\\css\\calendar.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\wwwroot\\css\\calendar.css",
+              "RelativeToolTip": "HabitTracker.Web\\wwwroot\\css\\calendar.css",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-24T20:50:28.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RoutineHabit.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\RoutineHabit.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Model\\RoutineHabit.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\RoutineHabit.cs",
+              "RelativeToolTip": "HabitTracker.Model\\RoutineHabit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:41:17.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Routine.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\Routine.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Model\\Routine.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\Routine.cs",
+              "RelativeToolTip": "HabitTracker.Model\\Routine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:41:14.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Habit.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\Habit.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Model\\Habit.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\Habit.cs",
+              "RelativeToolTip": "HabitTracker.Model\\Habit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T22:23:37.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\AppUser.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Model\\AppUser.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\AppUser.cs",
+              "RelativeToolTip": "HabitTracker.Model\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T01:14:23.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HabitEntry.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\HabitEntry.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Model\\HabitEntry.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\HabitEntry.cs",
+              "RelativeToolTip": "HabitTracker.Model\\HabitEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T22:23:46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ReminderLog.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\ReminderLog.cs",
+              "RelativeDocumentMoniker": "HabitTracker.Model\\ReminderLog.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Model\\ReminderLog.cs",
+              "RelativeToolTip": "HabitTracker.Model\\ReminderLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T14:35:06.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "HabitDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.DAL\\HabitDbContext.cs",
+              "RelativeDocumentMoniker": "HabitTracker.DAL\\HabitDbContext.cs",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.DAL\\HabitDbContext.cs",
+              "RelativeToolTip": "HabitTracker.DAL\\HabitDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:07:21.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T16:29:23.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-16T12:34:37.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "HabitTracker.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\anton\\Documents\\HabitTracker\\HabitTracker.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "HabitTracker.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T22:37:19.008Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

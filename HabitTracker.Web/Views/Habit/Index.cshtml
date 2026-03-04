@@ -1,0 +1,317 @@
+﻿@model List<HabitTracker.Model.Habit>
+
+@{
+    ViewData["Title"] = "My Habits";
+    var categoryMeta = ViewBag.CategoryMeta as Dictionary<string, (string Icon, string Color)>;
+    var todayName = DateTime.Today.DayOfWeek.ToString();
+    bool isArchivedView = (string)ViewBag.StatusFilter == "archived";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/habits.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<div class="habits-header d-flex align-items-center justify-content-between flex-wrap gap-2">
+    <h2 class="m-0">@ViewData["Title"]</h2>
+</div>
+
+<div class="mb-3">
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="fa fa-plus me-1"></i> Add New Habit
+    </a>
+</div>
+
+<ul class="nav nav-tabs mb-4">
+    <li class="nav-item">
+        <a class="nav-link @(ViewBag.StatusFilter == "active" ? "active" : "")"
+           asp-action="Index" asp-route-statusFilter="active">Active</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link @(ViewBag.StatusFilter == "archived" ? "active" : "")"
+           asp-action="Index" asp-route-statusFilter="archived">Archived</a>
+    </li>
+</ul>
+
+@if (!Model.Any())
+{
+    <div class="empty-state text-center p-5 home-surface rounded-4">
+        <div class="empty-emoji mb-2">🌱</div>
+        <h5 class="mb-1">No habits yet</h5>
+        <p class="text-muted mb-3">Start by creating your first habit.</p>
+        <a asp-action="Create" class="btn btn-primary"><i class="fa fa-plus me-1"></i> Add New Habit</a>
+    </div>
+}
+else
+{
+    <div class="row g-3">
+        @foreach (var habit in Model)
+        {
+            var catColor = (categoryMeta != null && categoryMeta.ContainsKey(habit.Category))
+            ? categoryMeta[habit.Category].Color : "#999";
+            var catIcon = (categoryMeta != null && categoryMeta.ContainsKey(habit.Category))
+            ? categoryMeta[habit.Category].Icon : "fa-question";
+
+            var todayCompleted = habit.HabitEntries?.Any(e => e.EntryDate.Date == DateTime.Today && e.IsCompleted) ?? false;
+            var isPlannedToday = habit.FrequencyArray != null && habit.FrequencyArray.Contains(todayName);
+            string timeText = habit.ReminderTime.HasValue ? DateTime.Today.Add(habit.ReminderTime.Value).ToString("HH:mm") : "--:--";
+
+            int prBars = habit.Priority == HabitTracker.Model.Priority.Low ? 1 :
+            habit.Priority == HabitTracker.Model.Priority.Medium ? 2 : 3;
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="habit-card home-surface rounded-4 p-3 @(isPlannedToday ? "" : "not-planned")"
+                     data-habit-id="@habit.Id"
+                     data-habit-name="@habit.Name"
+                     data-is-planned="@(isPlannedToday.ToString().ToLower())">
+
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <div class="cat-chip">
+                            <span class="cat-icon" style="color:@catColor"><i class="fa @catIcon"></i></span>
+                            <span class="cat-name">@habit.Category</span>
+                        </div>
+
+                        <div class="d-flex align-items-center gap-2">
+                            @if (isArchivedView)
+                            {
+                                <span class="status-badge @(habit.Status == HabitTracker.Model.Status.Completed ? "completed" : "paused")">
+                                    @(habit.Status == HabitTracker.Model.Status.Completed ? "Completed" : "Paused")
+                                </span>
+                            }
+                            <div class="reminder-time" title="Reminder time">@timeText</div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start justify-content-between">
+                        <div class="pe-2">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <h5 class="habit-title m-0">@habit.Name</h5>
+
+                                @if (!isArchivedView)
+                                {
+                                    <span class="priority-bars" title="Priority: @habit.Priority">
+                                        @for (int i = 0; i < prBars; i++)
+                                        {
+                                            <span></span>
+                                        }
+                                    </span>
+                                }
+
+                                @if (todayCompleted)
+                                {
+                                    <i class="fa fa-check-circle tick-icon" aria-hidden="true" title="Completed today"></i>
+                                }
+                            </div>
+                            @if (!string.IsNullOrWhiteSpace(habit.Description))
+                            {
+                                <div class="text-muted small line-clamp-2">@habit.Description</div>
+                            }
+                        </div>
+
+                        <div class="dropdown no-card-open">
+                            <button class="btn btn-sm btn-ghost no-card-open" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa fa-ellipsis-h"></i>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" asp-action="Edit" asp-route-id="@habit.Id">Edit</a></li>
+                                <li><a class="dropdown-item" asp-action="Details" asp-route-id="@habit.Id">Details</a></li>
+                                <li>
+                                    <a class="dropdown-item"
+                                       asp-controller="HabitEntry"
+                                       asp-action="History"
+                                       asp-route-habitId="@habit.Id"
+                                       asp-route-returnUrl="@Url.Action("Index","Habit", new { statusFilter = ViewBag.StatusFilter })">
+                                        History
+                                    </a>
+                                </li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><a class="dropdown-item text-danger" asp-action="Delete" asp-route-id="@habit.Id">Delete</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="days-wrap mt-3">
+                        @{
+                            string[] order = new[] { "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday" };
+                            foreach (var d in order)
+                            {
+                                var active = habit.FrequencyArray != null && habit.FrequencyArray.Contains(d);
+                                <span class="day-chip @(active ? "on" : "off") @(d==todayName ? "today" : "")" title="@d">
+                                    @d.Substring(0, 2)
+                                </span>
+                            }
+                        }
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                        <div class="d-flex align-items-center gap-2">
+                            @if (isPlannedToday)
+                            {
+                                <input type="checkbox" class="form-check-input complete-checkbox no-card-open"
+                                       data-habit-id="@habit.Id" @(todayCompleted ? "checked" : "") />
+                                <span class="small text-muted">Today</span>
+                            }
+                            else
+                            {
+                                <input type="checkbox" class="form-check-input" disabled />
+                                <span class="small text-muted">Not planned today</span>
+                            }
+                        </div>
+
+                        <div class="d-flex align-items-center gap-2">
+                            @if (isPlannedToday)
+                            {
+                                <button type="button"
+                                        class="btn btn-sm btn-soft-primary open-entry-modal no-card-open"
+                                        data-habit-id="@habit.Id"
+                                        data-habit-name="@habit.Name">
+                                    Quick Entry
+                                </button>
+                            }
+                            else
+                            {
+                                <button type="button" class="btn btn-sm btn-soft-muted" disabled>Quick Entry</button>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+<div class="modal fade" id="habitEntryModal" tabindex="-1" role="dialog" aria-labelledby="habitEntryModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content home-surface">
+            <form id="habitEntryForm" method="post" asp-controller="HabitEntry" asp-action="QuickAdd">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="habitEntryModalLabel">Add Entry</h5>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" name="HabitId" id="habitIdInput" />
+
+                    <div class="form-group mb-3">
+                        <label for="note" class="form-label">Note</label>
+                        <textarea name="Note" class="form-control" id="noteInput" rows="3"></textarea>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label for="valueEntered" class="form-label">Value Entered</label>
+                        <input type="number" name="ValueEntered" class="form-control" id="valueInput" />
+                    </div>
+
+                    <div class="form-check">
+                        <input type="hidden" name="IsCompleted" value="false" />
+                        <input type="checkbox" name="IsCompleted" value="true" class="form-check-input" id="completedCheckbox" />
+                        <label class="form-check-label" for="completedCheckbox">Completed</label>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Save Entry</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).on("change", ".complete-checkbox", function () {
+            var checkbox = $(this);
+            var habitId = checkbox.data("habit-id");
+            var isCompleted = checkbox.is(":checked");
+
+            $.ajax({
+                url: '/HabitEntry/ToggleComplete',
+                type: 'POST',
+                data: { habitId: habitId, isCompleted: isCompleted },
+                success: function (response) {
+                    if (response.success) {
+                        var card = checkbox.closest(".habit-card");
+                        var titleWrap = card.find(".habit-title").parent();
+                        if (isCompleted) {
+                            if (card.find(".tick-icon").length === 0) {
+                                titleWrap.append(' <i class="fa fa-check-circle tick-icon" aria-hidden="true"></i>');
+                            }
+                        } else {
+                            card.find(".tick-icon").remove();
+                        }
+                    }
+                },
+                error: function () { alert("Error updating habit status."); }
+            });
+        });
+
+        $(document).on("click", ".habit-card", function (e) {
+            if ($(e.target).closest(".no-card-open").length) return;
+
+            const card = $(this);
+            const planned = card.data("is-planned") === true || card.data("is-planned") === "true";
+            if (!planned) return; 
+
+            const habitId = card.data("habit-id");
+            const habitName = card.data("habit-name");
+            openEntryModal(habitId, habitName);
+        });
+
+        $(document).on("click", ".open-entry-modal", function (e) {
+            e.stopPropagation();
+            const habitId = $(this).data("habit-id");
+            const habitName = $(this).data("habit-name");
+            openEntryModal(habitId, habitName);
+        });
+
+        function openEntryModal(habitId, habitName) {
+            $("#habitIdInput").val(habitId);
+            $("#habitEntryModalLabel").text(`Add Entry for: ${habitName}`);
+            $("#noteInput").val("");
+            $("#valueInput").val("");
+            $("#completedCheckbox").prop("checked", false);
+
+            $.get(`/HabitEntry/GetTodayEntry?habitId=${habitId}`, function (data) {
+                if (data) {
+                    $("#noteInput").val(data.note || "");
+                    $("#valueInput").val(data.valueEntered || "");
+                    $("#completedCheckbox").prop("checked", data.isCompleted);
+                }
+                $("#habitEntryModal").modal("show");
+            }).fail(function () {
+                $("#habitEntryModal").modal("show");
+            });
+        }
+
+        $("#habitEntryForm").on("submit", function (e) {
+            e.preventDefault();
+            var form = $(this);
+
+            $.ajax({
+                url: form.attr("action"),
+                type: "POST",
+                data: form.serializeArray(),
+                success: function (response) {
+                    if (response.success) {
+                        var card = $(`.habit-card[data-habit-id='${response.habitId}']`);
+                        card.find(".complete-checkbox").prop("checked", response.isCompleted);
+                        var titleWrap = card.find(".habit-title").parent();
+
+                        if (response.isCompleted) {
+                            if (card.find(".tick-icon").length === 0) {
+                                titleWrap.append(' <i class="fa fa-check-circle tick-icon" aria-hidden="true"></i>');
+                            }
+                        } else {
+                            card.find(".tick-icon").remove();
+                        }
+
+                        $("#habitEntryModal").modal("hide");
+                    } else {
+                        alert("Greška kod spremanja zapisa.");
+                    }
+                },
+                error: function () {
+                    alert("Server error kod spremanja zapisa.");
+                }
+            });
+        });
+    </script>
+}

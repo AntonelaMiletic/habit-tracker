@@ -1,0 +1,249 @@
+﻿@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Register";
+}
+
+<section class="hero-wrap py-5">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-6">
+                <p class="text-uppercase fw-semibold small text-muted mb-2">Welcome</p>
+                <h1 class="display-5 fw-semibold mb-3">Get your life together</h1>
+                <p class="lead mb-4">
+                    Track your habits, routines, and progress in one place. Stay consistent and watch your streaks grow.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a asp-controller="Habit" asp-action="DailyHabits" class="btn btn-primary px-4">Go to Today</a>
+                    <a asp-controller="Habit" asp-action="Create" class="btn btn-outline-secondary px-4">+ Add Habit</a>
+                </div>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <div class="mini-widget">
+                        <div class="mini-label">Current Streak</div>
+                        <div class="mini-value">4<span class="mini-unit"> days</span></div>
+                    </div>
+                    <div class="mini-widget">
+                        <div class="mini-label">This Week</div>
+                        <div class="mini-value">8<span class="mini-unit">/ 14</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+                <div class="hero-illustration">
+                    <svg viewBox="0 0 520 360" class="w-100 h-auto" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                                <stop offset="0%"  stop-color="var(--primary)" stop-opacity="0.25"/>
+                                <stop offset="100%" stop-color="var(--warning)" stop-opacity="0.25"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="0" y="0" width="520" height="360" rx="28" fill="url(#g1)"></rect>
+
+                        <g transform="translate(40,40)">
+                            <rect width="280" height="140" rx="16" fill="white" stroke="rgba(0,0,0,.06)"/>
+                            <text x="16" y="30" font-size="16" font-weight="700" fill="var(--text-main)">Today</text>
+
+                            <rect x="16" y="54" width="248" height="10" rx="6" fill="rgba(0,0,0,.08)"/>
+                            <rect x="16" y="54" width="150" height="10" rx="6" fill="url(#g1)"/>
+                            <text x="16" y="90" font-size="12" fill="var(--text-muted)">3/5 habits done</text>
+                            <g transform="translate(16,100)">
+                                <rect width="70" height="24" rx="12" fill="white" stroke="rgba(0,0,0,.08)"/>
+                                <text x="12" y="17" font-size="12" fill="var(--text-main)">Water</text>
+                                <g transform="translate(82,0)">
+                                    <rect width="84" height="24" rx="12" fill="white" stroke="rgba(0,0,0,.08)"/>
+                                    <text x="12" y="17" font-size="12" fill="var(--text-main)">Read 5p</text>
+                                </g>
+                            </g>
+                        </g>
+
+                        <g transform="translate(340,70)">
+                            <rect width="140" height="190" rx="16" fill="white" stroke="rgba(0,0,0,.06)"/>
+                            <text x="16" y="30" font-size="14" font-weight="700" fill="var(--text-main)">Calendar</text>
+                            <g transform="translate(20,56)" fill="var(--primary)">
+                                <circle cx="8"  cy="8"  r="6" opacity="0.25"/>
+                                <circle cx="32" cy="8"  r="6" opacity="0.6"/>
+                                <circle cx="56" cy="8"  r="6" opacity="0.25"/>
+                                <circle cx="80" cy="8"  r="6" opacity="0.6"/>
+                                <circle cx="8"  cy="32" r="6" opacity="0.6"/>
+                                <circle cx="32" cy="32" r="6" opacity="0.25"/>
+                                <circle cx="56" cy="32" r="6" opacity="0.6"/>
+                                <circle cx="80" cy="32" r="6" opacity="0.25"/>
+                                <circle cx="8"  cy="56" r="6" opacity="0.25"/>
+                                <circle cx="32" cy="56" r="6" opacity="0.6"/>
+                                <circle cx="56" cy="56" r="6" opacity="0.25"/>
+                                <circle cx="80" cy="56" r="6" opacity="0.6"/>
+                            </g>
+                        </g>
+
+                        <g transform="translate(80,210)">
+                            <rect width="220" height="100" rx="14" fill="white" stroke="rgba(0,0,0,.06)"/>
+                            <text x="16" y="30" font-size="14" font-weight="700" fill="var(--text-main)">Statistics</text>
+                            <g transform="translate(16,46)">
+                                <rect width="160" height="8" rx="4" fill="rgba(0,0,0,.08)"/>
+                                <rect width="110" height="8" rx="4" fill="var(--primary)"/>
+                            </g>
+                            <g transform="translate(16,66)">
+                                <rect width="160" height="8" rx="4" fill="rgba(0,0,0,.08)"/>
+                                <rect width="140" height="8" rx="4" fill="var(--warning)"/>
+                            </g>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8">
+            <div class="card-it p-4 p-md-5">
+                <div class="text-center mb-4">
+                    <h1 class="h3 mb-1">@ViewData["Title"]</h1>
+                    <p class="text-muted mb-0">Create your account to start tracking habits.</p>
+                </div>
+
+                <div asp-validation-summary="ModelOnly" class="text-danger small mb-3" role="alert"></div>
+
+                <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post" novalidate>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="form-floating">
+                                <input asp-for="Input.FirstName" class="form-control" autocomplete="given-name" placeholder="First Name" required />
+                                <label asp-for="Input.FirstName">First Name</label>
+                                <span asp-validation-for="Input.FirstName" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="form-floating">
+                                <input asp-for="Input.LastName" class="form-control" autocomplete="family-name" placeholder="Last Name" required />
+                                <label asp-for="Input.LastName">Last Name</label>
+                                <span asp-validation-for="Input.LastName" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <input asp-for="Input.Email" type="email" class="form-control" autocomplete="username" placeholder="name@example.com" required />
+                                <label asp-for="Input.Email">Email</label>
+                                <span asp-validation-for="Input.Email" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <input asp-for="Input.Password" id="Input_Password" type="password" class="form-control" autocomplete="new-password" placeholder="Password" minlength="6" required />
+                                <label asp-for="Input.Password">Password</label>
+                                <span asp-validation-for="Input.Password" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <input asp-for="Input.ConfirmPassword" id="Input_ConfirmPassword" type="password" class="form-control" autocomplete="new-password" placeholder="Confirm Password" required />
+                                <label asp-for="Input.ConfirmPassword">Confirm Password</label>
+                                <span asp-validation-for="Input.ConfirmPassword" class="text-danger small"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="registerSubmit" type="button" class="btn btn-primary w-100 mt-4">
+                        Create account
+                    </button>
+                </form>
+
+                <div class="divider my-4"><span>or</span></div>
+
+                @if ((Model.ExternalLogins?.Count ?? 0) > 0)
+                {
+                    <form id="external-account" asp-page="./ExternalLogin" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+                        @foreach (var provider in Model.ExternalLogins!)
+                        {
+                            <button type="submit"
+                                    class="btn btn-outline-secondary w-100 mb-2"
+                                    name="provider"
+                                    value="@provider.Name"
+                                    title="Log in using your @provider.DisplayName account">
+                                Continue with @provider.DisplayName
+                            </button>
+                        }
+                    </form>
+                }
+
+                <p class="text-center text-muted small mt-3 mb-0">
+                    Already have an account?
+                    <a asp-page="/Account/Login">Sign in</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        (function () {
+            const form = document.getElementById('registerForm');
+            const btn  = document.getElementById('registerSubmit');
+            if (!form || !btn) return;
+
+            const pwd = document.getElementById('Input_Password');
+            const cpw = document.getElementById('Input_ConfirmPassword');
+
+            function syncConfirmValidity() {
+                if (!pwd || !cpw) return;
+                if (cpw.value && pwd.value !== cpw.value) {
+                    cpw.setCustomValidity('The password and confirmation password do not match.');
+                } else {
+                    cpw.setCustomValidity('');
+                }
+            }
+
+            form.addEventListener('input', function (e) {
+                syncConfirmValidity();
+                if (typeof $ !== 'undefined' && $.validator && $(form).data('validator')) {
+                    $(form).validate().element(e.target);
+                }
+            }, true);
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                trySubmit();
+            });
+
+            btn.addEventListener('click', function () {
+                trySubmit();
+            });
+
+            function trySubmit() {
+                syncConfirmValidity();
+
+                if (typeof $ !== 'undefined' && $.validator) {
+                    $.validator.unobtrusive.parse(form); 
+                    if (!$(form).valid()) {
+                        focusFirstError();
+                        return; 
+                    }
+                } else {
+                    if (!form.checkValidity()) {
+                        if (form.reportValidity) form.reportValidity();
+                        focusFirstError();
+                        return; 
+                    }
+                }
+
+                form.submit();
+            }
+
+            function focusFirstError() {
+                const firstErr = form.querySelector('.input-validation-error') || form.querySelector(':invalid');
+                if (firstErr) firstErr.focus({ preventScroll: true });
+            }
+        })();
+    </script>
+}

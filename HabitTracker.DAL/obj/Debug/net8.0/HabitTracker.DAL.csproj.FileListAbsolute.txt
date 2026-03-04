@@ -1,0 +1,17 @@
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.AssemblyInfoInputs.cache
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.AssemblyInfo.cs
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.csproj.CoreCompileInputs.cache
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.csproj.AssemblyReference.cache
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\bin\Debug\net8.0\HabitTracker.DAL.deps.json
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\bin\Debug\net8.0\HabitTracker.DAL.runtimeconfig.json
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\bin\Debug\net8.0\HabitTracker.DAL.dll
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\bin\Debug\net8.0\HabitTracker.DAL.pdb
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\bin\Debug\net8.0\HabitTracker.Model.dll
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\bin\Debug\net8.0\HabitTracker.Model.pdb
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTra.AD015CF1.Up2Date
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.dll
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\refint\HabitTracker.DAL.dll
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.pdb
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\HabitTracker.DAL.genruntimeconfig.cache
+C:\Users\anton\Documents\HabitTracker\HabitTracker.DAL\obj\Debug\net8.0\ref\HabitTracker.DAL.dll

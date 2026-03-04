@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - HabitTracker</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/HabitTracker.Web.styles.css" asp-append-version="true" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Styles", required: false)
+</head>
+<body>
+    @if (User.Identity.IsAuthenticated)
+    {
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light glass-nav sticky-top">
+                <div class="container-fluid">
+
+                    <a class="navbar-brand fw-semibold brand-gradient" asp-controller="Home" asp-action="Index">
+                        Habit Tracker
+                    </a>
+
+                    <button class="navbar-toggler d-lg-none"
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#mainMenu"
+                            aria-controls="mainMenu"
+                            aria-expanded="false"
+                            aria-label="Menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    
+                    <div class="d-none d-lg-flex align-items-center ms-auto">
+                        <ul class="navbar-nav align-items-lg-center me-3">
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Habit" asp-action="DailyHabits">Today</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Habit" asp-action="Index">Habits</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Routine" asp-action="Index">Routine</a>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="statsDropdown" role="button" data-bs-toggle="dropdown">
+                                    Statistics
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" asp-controller="Statistics" asp-action="Index">Habit statistics</a></li>
+                                    <li><a class="dropdown-item" asp-controller="Statistics" asp-action="Overview">Overview</a></li>
+                                    <li><a class="dropdown-item" asp-controller="Statistics" asp-action="Trends">Trends</a></li>
+                                    <li><a class="dropdown-item" asp-controller="Statistics" asp-action="Calendar">Calendar</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <a class="btn btn-primary me-3 rounded-circle"
+                           style="width:42px;height:42px;display:flex;align-items:center;justify-content:center"
+                           asp-controller="Habit" asp-action="Create">+</a>
+
+                        <form asp-area="Identity" asp-page="/Account/Logout" method="post" id="logoutForm" class="mb-0">
+                            <button type="submit" class="btn btn-outline-secondary">Logout</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </header>
+    }
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    @RenderSection("Scripts", required: false)
+
+    <div class="offcanvas offcanvas-start offcanvas-custom"
+         id="mainMenu"
+         tabindex="-1"
+         aria-labelledby="mainMenuLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="mainMenuLabel">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body d-flex flex-column">
+            <div class="list-group list-group-flush mb-3">
+                <a class="list-group-item list-group-item-action" asp-controller="Habit" asp-action="DailyHabits">Today</a>
+                <a class="list-group-item list-group-item-action" asp-controller="Habit" asp-action="Index">Habits</a>
+                <a class="list-group-item list-group-item-action" asp-controller="Routine" asp-action="Index">Routine</a>
+
+                <div class="list-group-item fw-semibold disabled">Statistics</div>
+                <a class="list-group-item list-group-item-action ps-4" asp-controller="Statistics" asp-action="Index">Overview</a>
+                <a class="list-group-item list-group-item-action ps-4" asp-controller="Statistics" asp-action="Trends">Trends</a>
+                <a class="list-group-item list-group-item-action ps-4" asp-controller="Statistics" asp-action="Calendar">Calendar</a>
+            </div>
+
+            <div class="mt-auto pt-3 border-top">
+                <form asp-area="Identity" asp-page="/Account/Logout" method="post" class="w-100">
+                    <button type="submit" class="btn btn-outline-secondary w-100">Logout</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+
+    @if (User.Identity.IsAuthenticated)
+    {
+        <script>
+            const connection = new signalR.HubConnectionBuilder()
+                .withUrl("/reminderHub")       
+                .withAutomaticReconnect()
+                .build();
+
+            connection.on("ReceiveReminder", (message) => {
+                console.log("[SignalR] Reminder:", message);
+                alert(message);
+            });
+
+            async function start() {
+                try { await connection.start(); console.log("[SignalR] connected"); }
+                catch (err) { console.error("[SignalR] connect error:", err); setTimeout(start, 3000); }
+            }
+            connection.onclose(start);
+            start();
+        </script>
+    }
+</body>
+</html>

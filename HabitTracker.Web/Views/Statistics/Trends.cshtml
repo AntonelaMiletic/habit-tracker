@@ -1,0 +1,141 @@
+﻿@model dynamic
+@using System.Text.Json
+@{
+    ViewData["Title"] = "Trends";
+    int range = (int)Model.Range;
+    int off = (int)Model.Offset;
+    int? selectedHabit = (int?)Model.HabitId;
+    var distServer = Model.Distribution;
+}
+
+@section Styles {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="~/css/trends.css" asp-append-version="true" />
+}
+
+<div class="stats-wrap">
+    <div class="trends-header">
+        <div class="tr-left">
+            <h1 class="page-title">Trends</h1>
+            <div class="period-nav">
+                <a asp-action="Trends" asp-route-range="@range" asp-route-offset="@(off-1)" asp-route-habitId="@selectedHabit" class="pnav-btn" title="Previous"><i class="fas fa-chevron-left"></i></a>
+                <div class="period-label">@Model.Label</div>
+                <a asp-action="Trends" asp-route-range="@range" asp-route-offset="@(off+1)" asp-route-habitId="@selectedHabit" class="pnav-btn" title="Next"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+
+        <div class="filters">
+            <nav class="segmented">
+                <a asp-action="Trends" asp-route-range="14" asp-route-habitId="@selectedHabit" class="@(range==14?"active":"")">14d</a>
+                <a asp-action="Trends" asp-route-range="30" asp-route-habitId="@selectedHabit" class="@(range==30?"active":"")">30d</a>
+                <a asp-action="Trends" asp-route-range="90" asp-route-habitId="@selectedHabit" class="@(range==90?"active":"")">90d</a>
+            </nav>
+
+            <form method="get" asp-action="Trends" class="habit-filter">
+                <input type="hidden" name="range" value="@range" />
+                <input type="hidden" name="offset" value="@off" />
+                <select class="select" name="habitId" onchange="this.form.submit()">
+                    <option value="" selected="@(selectedHabit == null ? "selected" : null)">All habits</option>
+                    @foreach (var h in Model.Habits)
+                    {
+                        <option value="@h.Id" selected="@(selectedHabit == h.Id ? "selected" : null)">@h.Name</option>
+                    }
+                </select>
+            </form>
+        </div>
+    </div>
+
+    <div class="grid-top">
+        <section class="card-left chart-card">
+            <div class="section-title">Daily completions & success rate</div>
+            <div class="chart-box h-360"><canvas id="dailyChart"></canvas></div>
+            <div class="muted note">Bars = completed, Line = success rate (% of planned)</div>
+        </section>
+
+        <section class="card-right chart-card dist-card">
+            <div class="section-title">Completion distribution</div>
+            <div class="dist-body">
+                <div class="donut-sizer"><canvas id="distChart"></canvas></div>
+                <ul class="legend pills">
+                    <li><span class="left"><span class="dot dot-blue"></span>Completed</span><b>@distServer.Completed</b></li>
+                    <li><span class="left"><span class="dot dot-pink"></span>Failed</span><b>@distServer.Failed</b></li>
+                    <li><span class="left"><span class="dot dot-gray"></span>Skipped</span><b>@distServer.Skipped</b></li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <div class="grid-bot">
+        <section class="col-9 chart-card">
+            <div class="section-title">Completions by weekday</div>
+            <div class="chart-box h-220"><canvas id="weekdayChart"></canvas></div>
+        </section>
+        <div class="col-3"></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const daily = @Html.Raw(JsonSerializer.Serialize(Model.DailyTrend));
+        const dist = @Html.Raw(JsonSerializer.Serialize(Model.Distribution));
+        const wday = @Html.Raw(JsonSerializer.Serialize(Model.ByWeekday));
+
+        new Chart(document.getElementById('dailyChart'), {
+            data: {
+                labels: daily.map(x => x.DateLabel),
+                datasets: [
+                    {
+                        type: 'bar', label: 'Completed', data: daily.map(x => x.Completed),
+                        backgroundColor: 'rgba(100,160,255,.6)', borderColor: '#64a0ff'
+                    },
+                    {
+                        type: 'line', label: 'Success rate %', data: daily.map(x => x.SuccessRate),
+                        yAxisID: 'y1', tension: .35, borderWidth: 2, borderColor: '#f43f5e', pointRadius: 2
+                    }
+                ]
+            },
+            options: {
+                maintainAspectRatio: false,
+                interaction: { mode: 'index', intersect: false },
+                scales: {
+                    y: { beginAtZero: true, title: { display: true, text: 'Completed' } },
+                    y1: {
+                        beginAtZero: true, position: 'right', suggestedMax: 100,
+                        title: { display: true, text: '%' }, grid: { drawOnChartArea: false }
+                    }
+                },
+                plugins: { legend: { position: 'bottom' } }
+            }
+        });
+
+        new Chart(document.getElementById('distChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Completed', 'Failed', 'Skipped'],
+                datasets: [{
+                    data: [dist.Completed, dist.Failed, dist.Skipped],
+                    backgroundColor: ['#64a0ff', '#f43f5e', '#e5e7eb'],
+                    borderWidth: 0
+                }]
+            },
+            options: { maintainAspectRatio: false, cutout: '66%', plugins: { legend: { display: false } } }
+        });
+
+        new Chart(document.getElementById('weekdayChart'), {
+            type: 'bar',
+            data: {
+                labels: wday.map(x => x.Day),
+                datasets: [{
+                    label: 'Completions', data: wday.map(x => x.Count),
+                    backgroundColor: 'rgba(100,160,255,.6)', borderColor: '#64a0ff'
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                scales: { y: { beginAtZero: true, ticks: { precision: 0 } } },
+                plugins: { legend: { display: false } }
+            }
+        });
+    </script>
+}

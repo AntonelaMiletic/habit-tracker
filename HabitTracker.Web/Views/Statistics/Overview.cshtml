@@ -1,0 +1,154 @@
+﻿@model dynamic
+@using System.Text.Json
+@using System.Globalization
+@{
+    ViewData["Title"] = "Overview";
+    string p = Model.Period;
+    int off = (int)Model.Offset;
+    var s = Model.Summary;
+}
+
+@section Styles {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="~/css/overview.css" asp-append-version="true" />
+}
+
+<div class="stats-wrap">
+    <div class="stats-header overview-header">
+        <div class="oh-left">
+            <h1 class="page-title">Overview</h1>
+
+            <div class="period-nav">
+                <a asp-action="Overview" asp-route-period="@p" asp-route-offset="@(off-1)" class="pnav-btn" title="Previous">
+                    <i class="fas fa-chevron-left"></i>
+                </a>
+                <div class="period-label">@Model.Label</div>
+                <a asp-action="Overview" asp-route-period="@p" asp-route-offset="@(off+1)" class="pnav-btn" title="Next">
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <nav class="segmented">
+            <a asp-action="Overview" asp-route-period="week" class="@(p=="week"?"active":"")">Week</a>
+            <a asp-action="Overview" asp-route-period="month" class="@(p=="month"?"active":"")">Month</a>
+            <a asp-action="Overview" asp-route-period="year" class="@(p=="year"?"active":"")">Year</a>
+            <a asp-action="Overview" asp-route-period="all" class="@(p=="all"?"active":"")">All time</a>
+        </nav>
+    </div>
+
+    <div class="ov-grid">
+        <div class="ov-col-3">
+            <div class="metric-card">
+                <div class="metric-title">Success rate</div>
+                <div class="metric-value">@(((double)s.Success).ToString("0"))%</div>
+                <div class="muted">@s.Completed / @s.Planned completed</div>
+            </div>
+        </div>
+        <div class="ov-col-3">
+            <div class="metric-card">
+                <div class="metric-title">Completed</div>
+                <div class="metric-value metric-green">@s.Completed</div>
+                <div class="muted">In selected period</div>
+            </div>
+        </div>
+        <div class="ov-col-3">
+            <div class="metric-card">
+                <div class="metric-title">Skipped</div>
+                <div class="metric-value metric-amber">@s.Skipped</div>
+                <div class="muted">Planned but no entry</div>
+            </div>
+        </div>
+        <div class="ov-col-3">
+            <div class="metric-card">
+                <div class="metric-title">Failed</div>
+                <div class="metric-value metric-red">@s.Failed</div>
+                <div class="muted">Recorded failures</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="ov-grid">
+        <div class="ov-col-6">
+            <section class="section-card">
+                <div class="section-title">Score by habit</div>
+                <div class="hlist" aria-live="polite">
+                    @foreach (var h in Model.PerHabit)
+                    {
+                        double pct = (double)h.Percent;
+                        string pctStr = pct.ToString("0.##", CultureInfo.InvariantCulture); 
+                        <div class="item">
+                            <div class="name" title="@h.HabitName">@h.HabitName</div>
+                            <div class="bar"><div class="fill" style="width:@pctStr%"></div></div>
+                            <div class="pct">@pct.ToString("0")%</div>
+                        </div>
+                    }
+                </div>
+            </section>
+        </div>
+
+        <div class="ov-col-6">
+            <section class="section-card">
+                <div class="section-title">Status distribution</div>
+                <canvas id="distChart" aria-label="Distribution chart"></canvas>
+                <div class="muted hint">Completed / Failed / Skipped</div>
+            </section>
+        </div>
+    </div>
+
+    <div class="ov-grid">
+        <div class="ov-col-8">
+            <section class="section-card">
+                <div class="section-title">Best days of week</div>
+                <canvas id="daysChart" aria-label="Best days"></canvas>
+            </section>
+        </div>
+
+        <div class="ov-col-4">
+            <section class="section-card">
+                <div class="section-title">Top streaks</div>
+                <ul class="streak-list">
+                    @foreach (var t in Model.TopStreaks)
+                    {
+                        <li class="streak-item">
+                            <div class="stk-name">@t.HabitName</div>
+                            <div class="stk-badges">
+                                <span class="chip chip-green"><i class="fas fa-fire"></i> @t.Current</span>
+                                <span class="chip chip-amber"><i class="fas fa-crown"></i> @t.Longest</span>
+                            </div>
+                        </li>
+                    }
+                </ul>
+            </section>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const summary = @Html.Raw(JsonSerializer.Serialize(Model.Summary));
+        const bestDays = @Html.Raw(JsonSerializer.Serialize(Model.BestDays));
+
+        new Chart(document.getElementById('distChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Completed', 'Failed', 'Skipped'],
+                datasets: [{ data: [summary.Completed, summary.Failed, summary.Skipped] }]
+            },
+            options: { plugins: { legend: { position: 'bottom' } } }
+        });
+
+        new Chart(document.getElementById('daysChart'), {
+            type: 'bar',
+            data: {
+                labels: bestDays.map(x => x.Day),
+                datasets: [{ label: 'Completions', data: bestDays.map(x => x.Count) }]
+            },
+            options: {
+                scales: { y: { beginAtZero: true, ticks: { precision: 0 } } },
+                plugins: { legend: { display: false } }
+            }
+        });
+    </script>
+}

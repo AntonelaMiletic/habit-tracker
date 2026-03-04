@@ -1,0 +1,103 @@
+﻿.page-title {
+    margin-top: 1.25rem;
+    margin-bottom: .75rem;
+    color: var(--text-main);
+    font-weight: 500; 
+}
+
+.home-surface {
+    background: var(--bg-card);
+    border: 1px solid rgba(0,0,0,.06);
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+}
+
+.preview-card {
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.06);
+    box-shadow: var(--shadow-soft);
+}
+
+.cat-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .35rem .7rem;
+    border: 1px solid rgba(0,0,0,.06);
+    border-radius: 999px;
+    background: #fff;
+    box-shadow: var(--shadow-soft);
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+    .cat-chip i {
+        font-size: 1.1rem;
+    }
+
+.days-select {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+
+.day-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .45rem .7rem;
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,.06);
+    background: #fff;
+    color: var(--text-muted);
+    cursor: pointer;
+    user-select: none;
+    box-shadow: var(--shadow-soft);
+    transition: transform .12s ease, box-shadow .2s ease, border-color .2s, background .2s;
+}
+
+    .day-pill:hover {
+        transform: translateY(-1px);
+    }
+
+    .day-pill.on {
+        color: var(--text-main);
+        background: rgba(246,195,107,.18);
+        border-color: rgba(246,195,107,.4);
+    }
+
+    .day-pill .abbr {
+        font-weight: 700;
+    }
+
+    .day-pill .full {
+        display: none;
+    }
+
+@media (min-width: 576px) {
+    .day-pill .full {
+        display: inline;
+    }
+}
+
+.btn-soft-muted {
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    color: var(--text-muted);
+    border-radius: 999px;
+}
+
+.btn-primary {
+    border: none;
+    border-radius: 999px;
+}
+
+.form-control, .form-select {
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,.08);
+}
+
+.create-form .form-label {
+    font-weight: 600;
+    color: var(--text-main);
+}

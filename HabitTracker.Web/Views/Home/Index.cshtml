@@ -1,0 +1,230 @@
+﻿@using HabitTracker.DAL
+@using HabitTracker.Model
+@using HabitTracker.Services
+@inject HabitDbContext Db
+@inject Microsoft.AspNetCore.Identity.UserManager<AppUser> UserManager
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+}
+
+@{
+    ViewData["Title"] = "Home";
+
+    var user = await UserManager.GetUserAsync(User);
+    var today = DateTime.Today;
+    var dayName = today.DayOfWeek.ToString();
+
+    var habits = new List<Habit>();
+    if (user != null)
+    {
+        habits = await Db.Habits
+            .Where(h => h.UserId == user.Id && h.Status == Status.Active)
+            .Include(h => h.HabitEntries)
+            .ToListAsync();
+
+        habits.ForEach(h => h.FrequencyArray = h.Frequency?.Split(',') ?? Array.Empty<string>());
+    }
+
+    var todays = habits.Where(h => h.FrequencyArray.Contains(dayName)).ToList();
+
+    int totalToday = todays.Count;
+    int completedToday = todays.Count(h =>
+        h.HabitEntries?.Any(e => e.EntryDate.Date == today && e.IsCompleted) == true);
+    double todayProgress = totalToday > 0 ? Math.Round(completedToday * 100.0 / totalToday) : 0;
+
+    int currentStreak = habits.Select(h => StreakCalculator.Calculate(h).Current).DefaultIfEmpty(0).Max();
+    int longestStreak = habits.Select(h => StreakCalculator.Calculate(h).Longest).DefaultIfEmpty(0).Max();
+
+    var startOfWeek = today.AddDays(-(int)today.DayOfWeek + (int)DayOfWeek.Monday);
+    int daysInRange = (today - startOfWeek).Days + 1;
+
+    int weekTotal = 0;
+    for (int i = 0; i < daysInRange; i++)
+    {
+        var dName = startOfWeek.AddDays(i).DayOfWeek.ToString();
+        weekTotal += habits.Count(h => h.FrequencyArray.Contains(dName));
+    }
+
+    int weekDone = habits.Sum(h =>
+        (h.HabitEntries ?? new List<HabitEntry>())
+        .Count(e => e.IsCompleted && e.EntryDate.Date >= startOfWeek && e.EntryDate.Date <= today));
+
+    var timeline = todays
+        .Select(h => new
+        {
+            h.Id,
+            h.Name,
+            h.ReminderTime,
+            IsCompleted = h.HabitEntries?.Any(e => e.EntryDate.Date == today && e.IsCompleted) == true
+        })
+        .OrderBy(t => t.ReminderTime.HasValue ? 0 : 1)
+        .ThenBy(t => t.ReminderTime)
+        .ToList();
+
+    string TimeText(TimeSpan? ts) => ts.HasValue ? DateTime.Today.Add(ts.Value).ToString("HH:mm") : "--:--";
+}
+
+<section class="homepage-hero text-center py-5">
+    <div class="container">
+        <h1 class="display-6 fw-semibold">Welcome back</h1>
+        <p class="text-muted mb-4">Here’s an overview of your day</p>
+
+        <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a asp-controller="Habit" asp-action="DailyHabits" class="btn btn-primary px-4">Go to Today</a>
+            <a asp-controller="Habit" asp-action="Create" class="btn btn-outline-secondary px-4">+ Add Habit</a>
+        </div>
+    </div>
+</section>
+
+<section class="container py-4">
+    <div class="row g-3 justify-content-center">
+        <div class="col-12 col-md-10">
+            <div class="quick-actions d-flex flex-wrap gap-2">
+                <a asp-controller="Habit" asp-action="Index" class="quick-link">
+                    <span class="qa-icon">✓</span><span class="qa-text">Habits</span>
+                </a>
+                <a asp-controller="Habit" asp-action="DailyHabits" class="quick-link">
+                    <span class="qa-icon">◎</span><span class="qa-text">Today</span>
+                </a>
+                <a asp-controller="Routine" asp-action="Index" class="quick-link">
+                    <span class="qa-icon">↻</span><span class="qa-text">Routine</span>
+                </a>
+                <a asp-controller="Statistics" asp-action="Index" class="quick-link">
+                    <span class="qa-icon">▣</span><span class="qa-text">Statistics</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container pb-5">
+    <div class="row g-4 justify-content-center">
+        <div class="col-12 col-lg-10">
+            <div class="rounded-4 p-4 home-surface">
+                <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                    <div>
+                        <div class="fw-semibold mb-1">Today’s Progress</div>
+                        <div class="progress progress-home">
+                            <div class="progress-bar" role="progressbar"
+                                 style="width:@todayProgress%"
+                                 aria-valuenow="@todayProgress" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <small class="text-muted">@todayProgress% done</small>
+                    </div>
+
+                    <div class="d-flex gap-3">
+                        <div class="mini-widget">
+                            <div class="mini-label">Current Streak</div>
+                            <div class="mini-value">@currentStreak<span class="mini-unit"> days</span></div>
+                        </div>
+                        <div class="mini-widget">
+                            <div class="mini-label">Longest Streak</div>
+                            <div class="mini-value">@longestStreak<span class="mini-unit"> days</span></div>
+                        </div>
+                        <div class="mini-widget">
+                            <div class="mini-label">This Week</div>
+                            <div class="mini-value">@weekDone<span class="mini-unit"> / @weekTotal</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-4" />
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a asp-controller="Habit" asp-action="Create" class="chip-action">+ New Habit</a>
+                    <a asp-controller="Routine" asp-action="Create" class="chip-action">+ New Routine</a>
+                    <a asp-controller="Statistics" asp-action="Trends" class="chip-action">View Trends</a>
+                    <a asp-controller="Statistics" asp-action="Calendar" class="chip-action">Monthly Calendar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="today-timeline-section py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="h4 fw-semibold mb-0">Today’s Progress</h2>
+            <a asp-controller="Habit" asp-action="DailyHabits" class="btn btn-outline-secondary btn-sm">View All</a>
+        </div>
+
+        <div class="progress mb-5" style="height: 10px; border-radius: 6px;">
+            <div class="progress-bar" role="progressbar"
+                 style="width:@todayProgress%; background: var(--primary);"
+                 aria-valuenow="@todayProgress" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+
+        <div class="timeline">
+            @foreach (var item in timeline)
+            {
+                <div class="timeline-item @(item.IsCompleted ? "completed" : "")">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h6 class="mb-1">@item.Name</h6>
+                        <small class="text-muted">@TimeText(item.ReminderTime)</small>
+                    </div>
+                    <div class="timeline-action">
+                        @if (item.IsCompleted)
+                        {
+                            <span class="check-icon">✓</span>
+                        }
+                        else
+                        {
+                            <form asp-controller="HabitEntry" asp-action="ToggleComplete" method="post" class="d-inline js-ajax-toggle">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="habitId" value="@item.Id" />
+                                <input type="hidden" name="isCompleted" value="true" />
+                                <button class="btn btn-sm btn-primary rounded-circle" type="submit" aria-label="Mark completed">+</button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        (function () {
+            document.addEventListener('submit', async function (e) {
+                const form = e.target.closest('.js-ajax-toggle');
+                if (!form) return;
+
+                e.preventDefault();
+
+                const itemEl = form.closest('.timeline-item');
+                const btn = form.querySelector('button');
+
+                if (btn) btn.disabled = true;
+
+                try {
+                    const body = new URLSearchParams(new FormData(form));
+
+                    const res = await fetch(form.action, {
+                        method: 'POST',
+                        headers: { 'X-Requested-With': 'XMLHttpRequest' },
+                        body
+                    });
+
+                    const data = await res.json();
+
+                    if (data && data.success) {
+                        if (itemEl) itemEl.classList.add('completed');
+                        const check = document.createElement('span');
+                        check.className = 'check-icon';
+                        check.textContent = '✓';
+                        form.replaceWith(check);
+                    } else {
+                        console.warn('Toggle failed', data);
+                        if (btn) btn.disabled = false;
+                    }
+                } catch (err) {
+                    console.error(err);
+                    if (btn) btn.disabled = false;
+                }
+            }, true);
+        })();
+    </script>
+}

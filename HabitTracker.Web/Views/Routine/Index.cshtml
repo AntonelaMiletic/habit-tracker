@@ -1,0 +1,59 @@
+﻿@model IEnumerable<HabitTracker.Model.Routine>
+
+@{
+    ViewData["Title"] = "My Routines";
+
+    Func<string, (string g1, string g2)> grad = key =>
+    {
+        if (string.IsNullOrWhiteSpace(key)) key = "routine";
+        var hash = Math.Abs(key.GetHashCode());
+
+        var h1 = (hash % 360);
+        var h2 = ((hash / 7) % 360);
+
+        string c1 = $"hsl({h1}, 85%, 72%)";
+        string c2 = $"hsl({h2}, 75%, 65%)";
+        return (c1, c2);
+    };
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/routines.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<div class="routines-header">
+    <h2 class="page-title main-heading">Routines</h2>
+    <a asp-action="Create" class="btn btn-primary-soft">
+        <i class="fa fa-plus"></i> Add Routine
+    </a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="empty-state">
+        <div class="emoji">🧭</div>
+        <p>No routines yet. Create your first one!</p>
+        <a asp-action="Create" class="btn btn-primary"><i class="fa fa-plus"></i> New Routine</a>
+    </div>
+}
+else
+{
+    <div class="routine-list">
+        @foreach (var r in Model)
+        {
+            var count = r.RoutineHabits?.Count() ?? 0;
+            var key = $"{r.Id}-{r.Name}";
+            var g = grad(key);
+
+            <a class="routine-item" asp-action="Details" asp-route-id="@r.Id">
+                <div class="avatar-grad" style="--g1:@g.g1; --g2:@g.g2"></div>
+                <div class="meta">
+                    <div class="name">@r.Name</div>
+                    <div class="sub">@(count == 1 ? "1 habit" : $"{count} habits")</div>
+                </div>
+                <div class="chev"><i class="fa fa-chevron-right"></i></div>
+            </a>
+        }
+    </div>
+}

@@ -1,0 +1,256 @@
+﻿.page-title {
+    margin-top: 1.25rem;
+    margin-bottom: .75rem;
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.stats-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.stats-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: .75rem;
+    margin-bottom: .5rem;
+}
+
+.quick-nav {
+    display: flex;
+    gap: .5rem;
+    flex-wrap: wrap;
+}
+
+.qbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .45rem .8rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    color: var(--text-main);
+    font-weight: 600;
+    box-shadow: var(--shadow-soft);
+}
+
+    .qbtn:hover {
+        filter: brightness(.98)
+    }
+
+.empty-state {
+    text-align: center;
+    background: var(--bg-card);
+    border: 1px solid rgba(0,0,0,.06);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: var(--shadow-soft);
+    margin-top: .75rem;
+}
+
+.empty-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    margin: 0 auto .5rem;
+    display: grid;
+    place-items: center;
+    background: #fff5f7;
+    color: #ef476f;
+    border: 1px solid rgba(239,71,111,.25);
+}
+
+.muted {
+    color: var(--text-muted)
+}
+
+.cards-grid {
+    display: grid;
+    gap: 1rem;
+    margin-top: .75rem;
+    grid-template-columns: repeat(auto-fill,minmax(280px,1fr));
+}
+
+.home-surface {
+    background: var(--bg-card);
+    border: 1px solid rgba(0,0,0,.06);
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+}
+
+.rounded-4 {
+    border-radius: 16px
+}
+
+.stat-card {
+    padding: 14px
+}
+
+.card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .4rem;
+}
+
+.h-meta {
+    display: flex;
+    align-items: center;
+    gap: .6rem
+}
+
+.h-icon {
+    font-size: 1.15rem
+}
+
+.h-name {
+    font-weight: 800;
+    color: var(--text-main)
+}
+
+.h-cat {
+    font-size: .85rem
+}
+
+.ghost {
+    color: #9ca3af
+}
+
+    .ghost:hover {
+        color: #111827
+    }
+
+.streak-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: .4rem 0 .6rem
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .3rem .55rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    box-shadow: var(--shadow-soft);
+    font-weight: 600;
+    color: var(--text-main);
+    font-size: .9rem;
+}
+
+    .chip i {
+        opacity: .9
+    }
+
+.chip-green {
+    background: rgba(102,193,140,.18);
+    border-color: rgba(102,193,140,.35)
+}
+
+.chip-amber {
+    background: rgba(246,195,107,.18);
+    border-color: rgba(246,195,107,.35)
+}
+
+.chip-blue {
+    background: rgba(164,202,255,.18);
+    border-color: rgba(164,202,255,.35)
+}
+
+.progress-wrap {
+    margin: .1rem 0 .25rem
+}
+
+.progress-bar {
+    height: 8px;
+    border-radius: 999px;
+    background: #e5e7eb;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,.05)
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg,#ef9a9a,#f6c36b);
+    width: 0;
+    transition: width .4s ease;
+    border-right: 1px solid rgba(0,0,0,.05)
+}
+
+.progress-legend {
+    display: flex;
+    justify-content: space-between;
+    margin-top: .25rem
+}
+
+.desc {
+    margin-top: .35rem;
+    color: var(--text-main);
+    font-size: .92rem;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.06);
+    border-radius: 10px;
+    padding: .45rem .6rem
+}
+
+@media (max-width:600px) {
+    .stats-header {
+        align-items: flex-start;
+        flex-direction: column
+    }
+}
+
+.header-right {
+    display: flex;
+    align-items: flex-end;
+    gap: .6rem;
+    flex-wrap: wrap
+}
+
+.searchbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .35rem .6rem .35rem 2rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    box-shadow: var(--shadow-soft);
+    min-width: 220px;
+}
+
+    .searchbar i {
+        position: absolute;
+        left: .75rem;
+        opacity: .6
+    }
+
+    .searchbar input {
+        border: none;
+        outline: none;
+        width: 180px;
+        background: transparent;
+        color: var(--text-main);
+    }
+
+    .searchbar .clear {
+        text-decoration: none;
+        border: 1px solid rgba(0,0,0,.08);
+        padding: 0 .45rem;
+        border-radius: 999px;
+        color: #6b7280;
+        background: #fff;
+        line-height: 1.2
+    }
+
+        .searchbar .clear:hover {
+            color: #111827
+        }
+

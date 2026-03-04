@@ -1,0 +1,98 @@
+﻿@model HabitTracker.Model.Routine
+@{
+    ViewData["Title"] = "Routine Details";
+    var userHabits = ViewBag.UserHabits as List<HabitTracker.Model.Habit> ?? new();
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/routine-details.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+<div class="routine-wrap">
+
+    <div class="routine-header">
+        <div class="title-side">
+            <h2 class="page-title main-heading">@Model.Name</h2>
+            @if (!string.IsNullOrWhiteSpace(Model.Description))
+            {
+                <p class="sub preline">@Model.Description</p>
+            }
+        </div>
+
+        <div class="actions-side">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary-soft">
+                <i class="fa fa-edit"></i><span>Edit</span>
+            </a>
+            <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger-soft">
+                <i class="fa fa-trash"></i><span>Delete</span>
+            </a>
+        </div>
+    </div>
+
+    <section class="card block">
+        <div class="block-head">
+            <h3 class="block-title"><i class="fa fa-stream"></i> Habits</h3>
+        </div>
+
+        @if (Model.RoutineHabits != null && Model.RoutineHabits.Any())
+        {
+            <ul class="chips">
+                @foreach (var rh in Model.RoutineHabits)
+                {
+                    <li class="chip">
+                        <span class="chip-text">@rh.Habit?.Name</span>
+                        <form asp-action="RemoveHabit" method="post" class="chip-remove-form">
+                            <input type="hidden" name="routineId" value="@Model.Id" />
+                            <input type="hidden" name="habitId" value="@rh.HabitId" />
+                            <button type="submit" class="chip-remove" title="Remove">
+                                <i class="fa fa-times"></i>
+                            </button>
+                        </form>
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <div class="empty-state">
+                <div class="empty-icon"><i class="fa fa-puzzle-piece" aria-hidden="true"></i></div>
+                <p class="muted">No habits in this routine yet.</p>
+            </div>
+        }
+    </section>
+
+    <section class="card block">
+        <div class="block-head">
+            <h3 class="block-title"><i class="fa fa-plus-circle"></i> Add habit to routine</h3>
+        </div>
+
+        @if (userHabits.Any())
+        {
+            <form asp-action="AddHabit" method="post" class="add-form">
+                <input type="hidden" name="routineId" value="@Model.Id" />
+                <div class="add-row">
+                    <select name="habitId" class="form-select">
+                        @foreach (var habit in userHabits)
+                        {
+                            <option value="@habit.Id">@habit.Name</option>
+                        }
+                    </select>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fa fa-plus"></i><span>Add</span>
+                    </button>
+                </div>
+            </form>
+        }
+        else
+        {
+            <div class="empty-state">
+                <p class="muted">You have no <strong>active</strong> habits to add.</p>
+            </div>
+        }
+    </section>
+
+    <div class="footer-actions">
+        <a asp-action="Index" class="btn btn-secondary-soft"><i class="fa fa-arrow-left"></i><span>Back</span></a>
+    </div>
+</div>

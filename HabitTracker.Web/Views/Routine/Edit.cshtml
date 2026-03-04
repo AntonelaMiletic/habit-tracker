@@ -1,0 +1,45 @@
+﻿@model HabitTracker.Model.Routine
+@{
+    ViewData["Title"] = "Edit Routine";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/routine-edit.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+<div class="edit-wrap">
+    <h2 class="page-title">Edit Routine</h2>
+
+    <form asp-action="Edit" method="post" class="edit-form">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Id" />
+
+        <section class="card block">
+            <div class="block-head">
+                <h3 class="block-title"><i class="fa fa-pen"></i> Update Info</h3>
+            </div>
+            <div class="block-body">
+                <div class="form-row">
+                    <label asp-for="Name" class="form-label"></label>
+                    <input asp-for="Name" class="form-control" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+
+                <div class="form-row">
+                    <label asp-for="Description" class="form-label">Description</label>
+                    <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                </div>
+            </div>
+        </section>
+
+        <div class="form-actions">
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

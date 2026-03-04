@@ -1,0 +1,145 @@
+﻿@model List<HabitTracker.Model.Habit>
+@{
+    ViewData["Title"] = "Daily Habits";
+    var selectedDate = (DateTime)ViewBag.SelectedDate;
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/dailyhabits.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<div class="daily-header">
+    <h2 class="page-title">Daily Habits</h2>
+
+    <div class="filters">
+        <form method="get" class="filters-form">
+            <input type="date" name="date"
+                   value="@selectedDate.ToString("yyyy-MM-dd")"
+                   class="form-control date-input"
+                   onchange="this.form.submit()" />
+
+            <select name="category" class="form-select category-select" onchange="this.form.submit()">
+                <option value="">All categories</option>
+                @foreach (var cat in (List<string>)ViewBag.Categories)
+                {
+                    <option value="@cat" selected="@(cat == (string)ViewBag.SelectedCategory)">
+                        @cat
+                    </option>
+                }
+            </select>
+        </form>
+    </div>
+</div>
+
+<div class="day-strip">
+    @for (int i = -3; i <= 3; i++)
+    {
+        var day = selectedDate.AddDays(i);
+        var isSelected = day.Date == selectedDate.Date;
+        <a class="day-pill @(isSelected ? "active" : "")"
+           href="@Url.Action("DailyHabits", new { date = day.ToString("yyyy-MM-dd"), category = ViewBag.SelectedCategory })">
+            <span class="dow">@day.ToString("ddd")</span>
+            <span class="dom">@day.Day</span>
+        </a>
+    }
+</div>
+
+<div class="progress-card home-surface">
+    <div class="progress-head">
+        <div class="label">Completion</div>
+        <div class="val">@Math.Round((double)ViewBag.Progress, 0)%</div>
+    </div>
+    <div class="progress progress-home">
+        <div class="progress-bar" role="progressbar"
+             style="width:@Math.Round((double)ViewBag.Progress, 0)%;"
+             aria-valuenow="@ViewBag.Progress" aria-valuemin="0" aria-valuemax="100">
+        </div>
+    </div>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="empty-state home-surface">
+        <div class="emoji">🗓️</div>
+        <h5>No habits planned for this day</h5>
+        <p class="text-muted">Pick another date or add habits to this weekday.</p>
+    </div>
+}
+else
+{
+    <div class="timeline">
+        @foreach (var habit in Model.OrderBy(h => h.ReminderTime ?? TimeSpan.MaxValue).ThenBy(h => h.Name))
+        {
+            var isCompleted = habit.HabitEntries?.Any(e => e.EntryDate.Date == selectedDate.Date && e.IsCompleted) ?? false;
+            var timeText = habit.ReminderTime.HasValue
+            ? DateTime.Today.Add(habit.ReminderTime.Value).ToString("HH:mm")
+            : "--:--";
+
+            <div class="timeline-item home-surface">
+                <div class="time">@timeText</div>
+
+                <div class="dot"></div>
+
+                <div class="content">
+                    <div class="top-row">
+                        <div class="title-wrap">
+                            <h6 class="title" style="color:@habit.Color">@habit.Name</h6>
+                            @if (isCompleted)
+                            {
+                                <span class="badge-check" title="Completed">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                        <circle cx="12" cy="12" r="11" stroke="rgba(102,193,140,.9)" stroke-width="2"></circle>
+                                        <path d="M7 12.5l3.2 3.2L17 9" stroke="rgba(102,193,140,.9)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                            }
+                        </div>
+
+                        <div class="cat-chip">
+                            <i class="fa @habit.Icon" style="color:@habit.Color"></i>
+                            <span>@habit.Category</span>
+                        </div>
+                    </div>
+
+                    @if (!string.IsNullOrWhiteSpace(habit.Description))
+                    {
+                        <div class="desc text-muted">@habit.Description</div>
+                    }
+                </div>
+
+                <div class="act">
+                    <label class="pretty-check">
+                        <input type="checkbox"
+                               class="toggle-complete"
+                               data-habit-id="@habit.Id"
+                        @(isCompleted ? "checked" : "") />
+                        <span></span>
+                    </label>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@section Scripts {
+    <script>
+        document.addEventListener("change", function (e) {
+            const el = e.target;
+            if (!el.classList.contains("toggle-complete")) return;
+
+            const habitId = el.getAttribute("data-habit-id");
+            const isCompleted = el.checked;
+
+            fetch("/HabitEntry/ToggleComplete", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: new URLSearchParams({ habitId, isCompleted })
+            })
+                .then(r => r.json())
+                .then(res => {
+                    if (!res.success) { el.checked = !isCompleted; return; }
+                    location.reload();
+                });
+        });
+    </script>
+}

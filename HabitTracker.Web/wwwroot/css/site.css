@@ -1,0 +1,212 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+:root {
+    --bg-page: #fff7fb; 
+    --bg-card: #ffffff;
+    --primary: #f08bb4; 
+    --primary-hover: #e56e9f;
+    --success: #66c18c;
+    --warning: #f6c36b; 
+    --danger: #f08a8a; 
+    --text-main: #2f2a2a;
+    --text-muted: #8e8a8a;
+    --shadow-soft: 0 12px 30px rgba(240,139,180,0.12);
+}
+
+body {
+    background: var(--bg-page);
+    font-family: "Poppins", Arial, sans-serif;
+    color: var(--text-main);
+}
+
+.custom-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(0,0,0,0.05);
+    border-radius: 1.25rem;
+    box-shadow: var(--shadow-soft);
+}
+
+.custom-card .form-control {
+    height: 3.1rem;
+    border-radius: 0.75rem;
+    border-color: rgba(0,0,0,0.08);
+}
+
+.custom-card .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.25rem rgba(74, 144, 226, 0.25);
+}
+
+.form-floating > label {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: none;
+    border-radius: 999px;
+    padding: 0.55rem 1rem;
+    font-weight: 500;
+}
+
+    .btn-primary:hover {
+        background: var(--primary-hover);
+    }
+
+.btn-outline-secondary {
+    border-radius: 999px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    justify-content: center;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.divider > span {
+    padding: 0 0.5rem;
+    background: transparent;
+}
+
+.glass-nav {
+    background: rgba(255,255,255,.85);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0,0,0,.05);
+}
+
+.navbar .nav-link {
+    color: var(--text-main) !important;
+    opacity: .85;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    opacity: 1;
+}
+
+.brand-gradient {
+    background: linear-gradient(90deg, var(--primary), var(--warning));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+}
+
+.navbar .btn.rounded-circle {
+    border-color: rgba(0,0,0,.15);
+}
+
+.offcanvas-custom {
+    background: var(--bg-card);
+    border-right: 1px solid rgba(0,0,0,.06);
+    box-shadow: var(--shadow-soft);
+    --bs-offcanvas-width: 300px;
+}
+
+.offcanvas-custom .offcanvas-title {
+    color: var(--text-main);
+}
+
+.offcanvas-custom .list-group-item {
+    border: none;
+    border-radius: .75rem;
+    margin: .125rem .25rem;
+}
+
+.offcanvas-custom .list-group-item-action:hover {
+    background: rgba(0,0,0,.04);
+}
+
+.offcanvas-custom .list-group-item.disabled {
+    opacity: .8;
+    color: var(--text-muted);
+    background: transparent;
+}
+
+.navbar-toggler {
+    border: 0;
+}
+
+.navbar-toggler .navbar-toggler-icon {
+    filter: invert(0.6);
+}
+
+.hero-wrap {
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0%, var(--bg-page) 100%);
+}
+
+.hero-illustration {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(0,0,0,.06);
+}
+
+.mini-widget {
+    min-width: 140px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.06);
+    border-radius: 16px;
+    padding: .75rem 1rem;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+}
+
+.mini-label {
+    color: var(--text-muted);
+    font-size: .85rem;
+}
+
+.mini-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.mini-unit {
+    font-size: .9rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+@media (max-width: 991.98px) {
+    .hero-wrap .display-5 {
+        font-size: 2rem;
+    }
+}

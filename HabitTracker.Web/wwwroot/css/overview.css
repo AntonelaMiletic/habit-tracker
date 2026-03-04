@@ -1,0 +1,245 @@
+﻿.overview-header {
+    align-items: center;
+    gap: .75rem;
+    margin-top: 1rem;
+}
+
+    .overview-header .page-title {
+        margin: .25rem 0 .15rem;
+    }
+
+.oh-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .35rem;
+}
+
+.period-nav {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.period-label {
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.pnav-btn {
+    display: inline-grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    box-shadow: var(--shadow-soft);
+    color: var(--text-main);
+
+}
+
+    .pnav-btn i {
+        font-size: .9rem;
+        opacity: .9;
+    }
+
+    .pnav-btn:hover {
+        filter: brightness(.97);
+    }
+
+.segmented {
+    display: inline-flex;
+    gap: .4rem;
+    padding: .35rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    box-shadow: var(--shadow-soft);
+}
+
+    .segmented a {
+        text-decoration: none;
+        padding: .35rem .8rem;
+        border-radius: 999px;
+        font-weight: 700;
+        color: var(--text-main);
+    }
+
+        .segmented a.active {
+            background: #f43f5e;
+            color: #fff;
+        }
+
+.ov-grid {
+    display: grid;
+    gap: 1rem;
+    margin-top: .75rem;
+    grid-template-columns: repeat(12,1fr);
+}
+
+.ov-col-12 {
+    grid-column: span 12;
+}
+
+.ov-col-8 {
+    grid-column: span 8;
+}
+
+.ov-col-6 {
+    grid-column: span 6;
+}
+
+.ov-col-4 {
+    grid-column: span 4;
+}
+
+.ov-col-3 {
+    grid-column: span 3;
+}
+
+@media (max-width:1100px) {
+    .ov-col-3 {
+        grid-column: span 6
+    }
+
+    .ov-col-8 {
+        grid-column: span 12
+    }
+}
+
+@media (max-width:900px) {
+    .ov-col-6, .ov-col-4, .ov-col-3 {
+        grid-column: span 12;
+    }
+}
+
+.metric-card, .section-card {
+    padding: 1rem;
+    border-radius: 16px;
+    background: var(--bg-card);
+    border: 1px solid rgba(0,0,0,.06);
+    box-shadow: var(--shadow-soft);
+}
+
+.metric-title {
+    font-size: .9rem;
+    color: var(--text-muted);
+    margin-bottom: .15rem;
+}
+
+.metric-value {
+    font-size: 1.8rem;
+    font-weight: 900;
+}
+
+.metric-green {
+    color: #16a34a
+}
+
+.metric-red {
+    color: #ef4444
+}
+
+.metric-amber {
+    color: #d97706
+}
+
+.section-title {
+    font-weight: 900;
+    margin-bottom: .4rem;
+}
+
+.hint {
+    margin-top: .35rem;
+}
+
+.hlist .item {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    padding: .55rem .2rem;
+}
+
+.hlist .name {
+    flex: 0 0 40%;
+    font-weight: 800;
+    color: var(--text-main);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.hlist .bar {
+    flex: 1;
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,.05)
+}
+
+.hlist .fill {
+    height: 100%;
+    transition: width .5s ease;
+    background: linear-gradient(90deg,#f43f5e,#fb7185)
+}
+
+.hlist .pct {
+    width: 56px;
+    text-align: right;
+    font-weight: 700
+}
+
+.streak-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.streak-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .6rem;
+    padding: .4rem .2rem;
+}
+
+.stk-name {
+    font-weight: 800;
+    color: var(--text-main);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.stk-badges {
+    display: flex;
+    gap: .5rem;
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .25rem .5rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.08);
+    box-shadow: var(--shadow-soft);
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.chip-green {
+    background: rgba(102,193,140,.18);
+    border-color: rgba(102,193,140,.35)
+}
+
+.chip-amber {
+    background: rgba(246,195,107,.18);
+    border-color: rgba(246,195,107,.35)
+}

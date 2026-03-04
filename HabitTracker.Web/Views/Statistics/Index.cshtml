@@ -1,0 +1,101 @@
+﻿@model Dictionary<HabitTracker.Model.Habit, HabitTracker.Services.StreakResult>
+@{
+    ViewData["Title"] = "Statistics";
+    var q = ViewBag.Q as string ?? "";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/statistics.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+<div class="stats-wrap">
+    <div class="stats-header">
+        <h1 class="page-title">Statistics</h1>
+
+        <div class="header-right">
+            <form asp-action="Index" method="get" class="searchbar" role="search">
+                <i class="fa fa-search"></i>
+                <input type="text" name="q" value="@q" placeholder="Search habits…" aria-label="Search habits" />
+                @if (!string.IsNullOrWhiteSpace(q))
+                {
+                    <a class="clear" asp-action="Index" title="Clear">&times;</a>
+                }
+            </form>
+
+            <div class="quick-nav">
+                <a asp-action="Calendar" class="qbtn"><i class="fa fa-calendar-alt"></i> Calendar</a>
+                <a asp-action="Overview" class="qbtn"><i class="fa fa-chart-pie"></i> Overview</a>
+                <a asp-action="Trends" class="qbtn"><i class="fa fa-chart-line"></i> Trends</a>
+            </div>
+        </div>
+    </div>
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="empty-state">
+            <div class="empty-icon"><i class="fa fa-bar-chart"></i></div>
+            <h5>@(string.IsNullOrWhiteSpace(q) ? "No data yet" : "No habits match your search")</h5>
+            <p class="muted">
+                @(string.IsNullOrWhiteSpace(q)
+                    ? "Complete some habits to see your streaks and insights."
+                    : $"Try a different keyword than “{q}”.")
+            </p>
+        </div>
+    }
+    else
+    {
+        <div class="cards-grid">
+            @foreach (var kv in Model)
+            {
+                var habit = kv.Key;
+                var s = kv.Value;
+                var avgRounded = Math.Round(s.Average, 1);
+                var progress = (s.Longest > 0) ? Math.Min(100, Math.Round(100.0 * s.Current / s.Longest)) : 0;
+
+                <article class="stat-card home-surface rounded-4">
+                    <div class="card-head">
+                        <div class="h-meta">
+                            <div class="h-icon" style="color:@habit.Color"><i class="fa @habit.Icon"></i></div>
+                            <div>
+                                <div class="h-name">@habit.Name</div>
+                                @if (!string.IsNullOrWhiteSpace(habit.Category))
+                                {
+                                    <div class="h-cat muted"><i class="fa fa-tag"></i> @habit.Category</div>
+                                }
+                            </div>
+                        </div>
+                        <a asp-controller="HabitEntry"
+                           asp-action="History"
+                           asp-route-habitId="@habit.Id"
+                           asp-route-returnUrl="@Url.Action("Index","Statistics", new { q = ViewBag.Q })"
+                           class="ghost">
+                            <i class="fa fa-chevron-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="streak-row">
+                        <span class="chip chip-green"><i class="fa fa-fire"></i> Current: <b>@s.Current</b></span>
+                        <span class="chip chip-amber"><i class="fa fa-crown"></i> Longest: <b>@s.Longest</b></span>
+                        <span class="chip chip-blue"><i class="fa fa-wave-square"></i> Avg: <b>@avgRounded</b></span>
+                    </div>
+
+                    <div class="progress-wrap" title="Current vs. longest streak">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:@progress%"></div>
+                        </div>
+                        <div class="progress-legend">
+                            <span class="muted">0</span>
+                            <span class="muted">@s.Longest</span>
+                        </div>
+                    </div>
+
+                    @if (!string.IsNullOrWhiteSpace(habit.Description))
+                    {
+                        <div class="desc">@habit.Description</div>
+                    }
+                </article>
+            }
+        </div>
+    }
+</div>

@@ -1,0 +1,91 @@
+﻿.page-title {
+    margin: 1rem 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-main, #333);
+}
+
+.details-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.details-header {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    margin-bottom: 1.5rem;
+}
+
+.habit-name {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--text-main, #333);
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.detail-item {
+    background: #fafafa;
+    border: 1px solid rgba(0,0,0,0.05);
+    border-radius: 12px;
+    padding: .8rem 1rem;
+}
+
+    .detail-item .label {
+        display: block;
+        font-size: .85rem;
+        color: var(--text-muted, #666);
+        margin-bottom: .3rem;
+        font-weight: 600;
+    }
+
+    .detail-item .value {
+        font-size: 1rem;
+        color: var(--text-main, #333);
+    }
+
+    .detail-item em {
+        color: var(--text-muted, #888);
+        font-style: italic;
+    }
+
+.details-actions {
+    display: flex;
+    gap: .8rem;
+}
+
+.btn {
+    border-radius: 999px;
+    padding: .5rem 1.2rem;
+    font-weight: 500;
+    transition: all .2s ease;
+}
+
+.btn-primary {
+    background: #6c63ff;
+    border: none;
+    color: #fff;
+}
+
+    .btn-primary:hover {
+        background: #5a52e6;
+    }
+
+.btn-secondary {
+    background: #f8f9fa;
+    border: 1px solid rgba(0,0,0,0.08);
+    color: #555;
+}
+
+    .btn-secondary:hover {
+        background: #ececec;
+    }

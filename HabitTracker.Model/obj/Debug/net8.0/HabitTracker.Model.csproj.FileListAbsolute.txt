@@ -1,0 +1,12 @@
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\HabitTracker.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\HabitTracker.Model.AssemblyInfoInputs.cache
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\HabitTracker.Model.AssemblyInfo.cs
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\HabitTracker.Model.csproj.CoreCompileInputs.cache
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\bin\Debug\net8.0\HabitTracker.Model.deps.json
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\bin\Debug\net8.0\HabitTracker.Model.dll
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\bin\Debug\net8.0\HabitTracker.Model.pdb
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\HabitTracker.Model.csproj.AssemblyReference.cache
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\HabitTracker.Model.dll
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\refint\HabitTracker.Model.dll
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\HabitTracker.Model.pdb
+C:\Users\anton\Documents\HabitTracker\HabitTracker.Model\obj\Debug\net8.0\ref\HabitTracker.Model.dll

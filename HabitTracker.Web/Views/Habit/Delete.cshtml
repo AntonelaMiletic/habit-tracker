@@ -1,0 +1,52 @@
+﻿@model HabitTracker.Model.Habit
+
+@{
+    ViewData["Title"] = "Delete Habit";
+    var categoryMeta = ViewBag.CategoryMeta as Dictionary<string, (string Icon, string Color)>;
+    var cat = (categoryMeta != null && categoryMeta.ContainsKey(Model.Category))
+        ? categoryMeta[Model.Category]
+        : ("fa-tag", "#6b7280");
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/delete.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+<div class="confirm-overlay">
+    <div class="confirm-modal">
+        <div class="confirm-header">
+            <div class="confirm-icon"><i class="fa fa-exclamation-triangle"></i></div>
+            <div>
+                <h3 class="confirm-title">Are you sure you want to delete this habit?</h3>
+                <p class="confirm-sub">This action can’t be undone.</p>
+            </div>
+        </div>
+
+        <div class="confirm-body">
+            <p><strong>Category:</strong> <span class="cat-text" style="color:@cat.Item2"><i class="fa @cat.Item1"></i> @Model.Category</span></p>
+            <p><strong>Name:</strong> @Model.Name</p>
+            <p>
+                <strong>Frequency:</strong>
+                @if (Model.FrequencyArray != null && Model.FrequencyArray.Any())
+                {
+                    @string.Join(", ", Model.FrequencyArray)
+                }
+                else
+                {
+                    <em>Not set</em>
+                }
+            </p>
+            <p><strong>Priority:</strong> @Model.Priority</p>
+            <p><strong>Status:</strong> @Model.Status</p>
+        </div>
+
+        <div class="confirm-footer">
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            <form asp-action="Delete" method="post" class="d-inline">
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger">Delete</button>
+            </form>
+        </div>
+    </div>
+</div>

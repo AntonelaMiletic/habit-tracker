@@ -1,0 +1,45 @@
+﻿@model HabitTracker.Model.Routine
+@{
+    ViewData["Title"] = "Create Routine";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/routine-create.css" asp-append-version="true" />
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+<div class="create-wrap">
+    <h2 class="page-title">Create Routine</h2>
+
+    <form asp-action="Create" method="post" class="create-grid">
+        @Html.AntiForgeryToken()
+
+        <section class="card block">
+            <div class="block-head">
+                <h3 class="block-title"><i class="fa fa-clipboard-list"></i> Basics</h3>
+            </div>
+            <div class="block-body">
+                <div class="form-row">
+                    <label asp-for="Name" class="form-label"></label>
+                    <input asp-for="Name" class="form-control" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+
+                <div class="form-row">
+                    <label asp-for="Description" class="form-label">Description</label>
+                    <textarea asp-for="Description" class="form-control" rows="4" placeholder="Write a few lines…"></textarea>
+                    <span asp-validation-for="Description" class="text-danger"></span>
+                    <small class="muted">Line breaks will be kept in details.</small>
+                </div>
+            </div>
+        </section>
+
+        <div class="form-actions">
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-primary">Save routine</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}
